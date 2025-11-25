@@ -1,0 +1,68 @@
+[
+  {
+    "id": "fix1",
+    "seriesName": "IND vs PAK Asia Cup",
+    "teamA": "India",
+    "teamB": "Pakistan",
+    "status": "upcoming",
+    "startTime": "Tomorrow 19:30",
+    "venue": "Dubai",
+    "scoreA": "",
+    "scoreB": "",
+    "overs": "",
+    "resultText": ""
+  },
+  {
+    "id": "fix2",
+    "seriesName": "AUS vs ENG ODI",
+    "teamA": "Australia",
+    "teamB": "England",
+    "status": "upcoming",
+    "startTime": "Tomorrow 14:00",
+    "venue": "Melbourne",
+    "scoreA": "",
+    "scoreB": "",
+    "overs": "",
+    "resultText": ""
+  },
+  {
+    "id": "fix3",
+    "seriesName": "NZ vs SA T20",
+    "teamA": "New Zealand",
+    "teamB": "South Africa",
+    "status": "upcoming",
+    "startTime": "Tomorrow 18:00",
+    "venue": "Auckland",
+    "scoreA": "",
+    "scoreB": "",
+    "overs": "",
+    "resultText": ""
+  },
+  {
+    "id": "fix4",
+    "seriesName": "BAN vs SL ODI",
+    "teamA": "Bangladesh",
+    "teamB": "Sri Lanka",
+    "status": "upcoming",
+    "startTime": "Day after 15:00",
+    "venue": "Colombo",
+    "scoreA": "",
+    "scoreB": "",
+    "overs": "",
+    "resultText": ""
+  },
+  {
+    "id": "fix5",
+    "seriesName": "ZIM vs IRE T20",
+    "teamA": "Zimbabwe",
+    "teamB": "Ireland",
+    "status": "upcoming",
+    "startTime": "Day after 20:00",
+    "venue": "Harare",
+    "scoreA": "",
+    "scoreB": "",
+    "overs": "",
+    "resultText": ""
+  }
+]
+

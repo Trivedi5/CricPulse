@@ -1,0 +1,68 @@
+[
+  {
+    "id": "live1",
+    "seriesName": "IND vs AUS T20 Series",
+    "teamA": "India",
+    "teamB": "Australia",
+    "status": "live",
+    "startTime": "Today 19:30",
+    "venue": "Mumbai",
+    "scoreA": "142/3",
+    "scoreB": "138/9",
+    "overs": "18.2",
+    "resultText": ""
+  },
+  {
+    "id": "live2",
+    "seriesName": "ENG vs PAK ODI Series",
+    "teamA": "England",
+    "teamB": "Pakistan",
+    "status": "live",
+    "startTime": "Today 16:00",
+    "venue": "London",
+    "scoreA": "245/6",
+    "scoreB": "201/7",
+    "overs": "42.0",
+    "resultText": ""
+  },
+  {
+    "id": "live3",
+    "seriesName": "SA vs NZ T20",
+    "teamA": "South Africa",
+    "teamB": "New Zealand",
+    "status": "live",
+    "startTime": "Today 21:00",
+    "venue": "Johannesburg",
+    "scoreA": "98/2",
+    "scoreB": "0/0",
+    "overs": "11.0",
+    "resultText": ""
+  },
+  {
+    "id": "live4",
+    "seriesName": "BAN vs SL Test",
+    "teamA": "Bangladesh",
+    "teamB": "Sri Lanka",
+    "status": "live",
+    "startTime": "Today 10:00",
+    "venue": "Dhaka",
+    "scoreA": "310/4",
+    "scoreB": "0/0",
+    "overs": "82.0",
+    "resultText": ""
+  },
+  {
+    "id": "live5",
+    "seriesName": "ZIM vs IRE ODI",
+    "teamA": "Zimbabwe",
+    "teamB": "Ireland",
+    "status": "live",
+    "startTime": "Today 15:30",
+    "venue": "Harare",
+    "scoreA": "187/5",
+    "scoreB": "0/0",
+    "overs": "33.4",
+    "resultText": ""
+  }
+]
+

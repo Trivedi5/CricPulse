@@ -1,0 +1,68 @@
+[
+  {
+    "id": "res1",
+    "seriesName": "IND vs AUS ODI",
+    "teamA": "India",
+    "teamB": "Australia",
+    "status": "result",
+    "startTime": "Yesterday 14:00",
+    "venue": "Mumbai",
+    "scoreA": "289/8",
+    "scoreB": "251/10",
+    "overs": "50",
+    "resultText": "India won by 38 runs"
+  },
+  {
+    "id": "res2",
+    "seriesName": "ENG vs PAK Test",
+    "teamA": "England",
+    "teamB": "Pakistan",
+    "status": "result",
+    "startTime": "Yesterday 10:00",
+    "venue": "London",
+    "scoreA": "421/7d",
+    "scoreB": "310/10",
+    "overs": "115",
+    "resultText": "England won by 111 runs"
+  },
+  {
+    "id": "res3",
+    "seriesName": "SA vs NZ T20",
+    "teamA": "South Africa",
+    "teamB": "New Zealand",
+    "status": "result",
+    "startTime": "Yesterday 19:30",
+    "venue": "Cape Town",
+    "scoreA": "178/6",
+    "scoreB": "175/8",
+    "overs": "20",
+    "resultText": "South Africa won by 3 runs"
+  },
+  {
+    "id": "res4",
+    "seriesName": "BAN vs SL ODI",
+    "teamA": "Bangladesh",
+    "teamB": "Sri Lanka",
+    "status": "result",
+    "startTime": "Yesterday 15:30",
+    "venue": "Dhaka",
+    "scoreA": "247/6",
+    "scoreB": "221/9",
+    "overs": "50",
+    "resultText": "Bangladesh won by 26 runs"
+  },
+  {
+    "id": "res5",
+    "seriesName": "ZIM vs IRE T20",
+    "teamA": "Zimbabwe",
+    "teamB": "Ireland",
+    "status": "result",
+    "startTime": "Yesterday 21:00",
+    "venue": "Harare",
+    "scoreA": "162/7",
+    "scoreB": "159/9",
+    "overs": "20",
+    "resultText": "Zimbabwe won by 3 runs"
+  }
+]
+
